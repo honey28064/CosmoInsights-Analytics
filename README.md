@@ -23,16 +23,17 @@ The objective of this project is to understand customer feedback, evaluate produ
 ## Power BI Dashboard
 
 ### Home
-![Home](home_page.png)
+![Home](dashboard_screenshots/home_page.png)
 
 ### Business Overview
-![Overview](overview_page.png)
+![Overview](dashboard_screenshots/overview_page.png)
 
 ### Product Performance & Engagement
-![Products](products_page.png)
+![Products](dashboard_screenshots/products_page.png)
 
 ### Customer Insights & Sentiment Analysis
-![Customer Insights](sentiments_page.png)
+![Customer Insights](dashboard_screenshots/sentiments_page.png)
+
 
 ## Key Business Insights
 
@@ -44,7 +45,7 @@ The objective of this project is to understand customer feedback, evaluate produ
 
 ## Tools & Technologies
 
-- **SQL Server (SSMS / T-SQL):** Business analysis using aggregate functions, GROUP BY, CASE WHEN, CTEs, window functions, ranking, LAG(), and running totals.
+- **SQL Server (SSMS):** Business analysis using aggregate functions, GROUP BY, CASE WHEN, CTEs, window functions, ranking, LAG(), and running totals.
 - **Python:** Data cleaning, preprocessing, exploratory data analysis (EDA), and visualization using Pandas, NumPy, and Matplotlib.
 - **Power BI:** Four-page interactive dashboard with DAX measures, KPI cards, filters, and customer sentiment analysis.
 
