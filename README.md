@@ -1,52 +1,89 @@
-# CosmoInsights-Analytics
+# CosmoInsights: Customer Sentiment & Product Analytics
 
-End-to-end cosmetics e-commerce analytics project using **SQL, Python, and Power BI** — analyzing 4,000+ reviews across 450 products and 20 brands.
+An end-to-end cosmetics e-commerce analytics project using **Python, SQL Server, and Power BI** to explore customer reviews, product performance, brand ratings, and customer sentiment.
+
+The project analyzes a dataset of **4,000 records covering 450 products, 20 brands, and 6 categories**.
+
+## Project Overview
+
+The objective of this project is to understand customer feedback, evaluate product and brand performance, identify rating mismatches, and uncover recurring customer complaints through data analysis.
 
 ## Executive KPIs
+
 | Metric | Value |
-| :--- | :--- |
+|:---|---:|
 | Total Products | 450 |
 | Total Brands | 20 |
 | Total Categories | 6 |
-| Total Reviews | 4,000+ |
-| Avg Product Rating | 3.74 |
-| Avg Review Rating | 3.85 |
+| Total Records | 4,000 |
+| Valid Customer Reviews | 3,920 |
+| Average Product Rating | 3.74 |
+| Average Review Rating | 3.85 |
 
-## Interactive Power BI Dashboard
+## Power BI Dashboard
 
 ### Home
 ![Home](home_page.png)
 
-### Overview
+### Business Overview
 ![Overview](overview_page.png)
 
 ### Product Performance & Engagement
 ![Products](products_page.png)
 
 ### Customer Insights & Sentiment Analysis
-![Sentiments](sentiments_page.png)
+![Customer Insights](sentiments_page.png)
 
 ## Key Business Insights
-- **High-Demand Underperformers:** Identified Top 10 products with high review volume (2.7K–3.0K reviews) but low ratings (< 3.0) needing immediate quality intervention.
-- **Rating Traps:** Highlighted products with inflated listed ratings (5.0) versus significantly lower actual customer review ratings.
-- **Complaint Themes:** Tracked recurring customer issues across packaging, quality, pricing/value, and side effects/scent.
-- **Discount vs Engagement:** Analyzed review volume across discount bands (`0–10%`, `10–20%`, `20–30%`, `30–50%`) to evaluate promotional impact.
 
-## Tech Stack
-- **SQL (SSMS / T-SQL):** 9 business analysis queries using CTEs, `CASE WHEN`, `LAG()`, `DENSE_RANK()`, and running totals (`SUM() OVER()`).
-- **Python (`pandas`, `numpy`, `matplotlib`):** Data cleaning, exploratory data analysis (EDA), and rating-mismatch segmentation.
-- **Power BI:** 4-page interactive dashboard (`cosmo.pbit` template) with custom DAX measures and sentiment tracking.
+- **High-Demand Underperformers:** Identified products with high review volumes but relatively low product ratings, highlighting potential areas for improvement.
+- **Rating Mismatches:** Identified products where listed product ratings differ considerably from actual customer review ratings.
+- **Customer Complaints:** Analyzed recurring complaints related to product quality, packaging, skin-related issues, and fragrance.
+- **Discount vs. Engagement:** Examined review volume across discount ranges to understand the relationship between discounts and customer engagement.
+- **Customer Sentiment:** Analyzed customer review sentiment and recurring themes to better understand customer feedback.
+
+## Tools & Technologies
+
+- **SQL Server (SSMS / T-SQL):** Business analysis using aggregate functions, GROUP BY, CASE WHEN, CTEs, window functions, ranking, LAG(), and running totals.
+- **Python:** Data cleaning, preprocessing, exploratory data analysis (EDA), and visualization using Pandas, NumPy, and Matplotlib.
+- **Power BI:** Four-page interactive dashboard with DAX measures, KPI cards, filters, and customer sentiment analysis.
 
 ## Repository Structure
-- `sql/` — 9 analytical SQL queries (`01_Overall_KPIs.sql` to `09_Discount_Performance.sql`)
-- `cos.ipynb` — Python EDA & cleaning notebook
-- `cosmo.pbit` — Power BI dashboard template
-- `cosmoinsights.csv` — Dataset
-- `*.png` — Dashboard page previews
 
-- `cosmoinsights.csv` — Dataset
-- `*.png` — Dashboard page previews
+```text
+CosmoInsights/
+│
+├── sql/
+│   ├── 01_Overall_KPIs.sql
+│   ├── 02_Brand_Category_Performance.sql
+│   ├── 03_Top_Products.sql
+│   ├── 04_Product_Rating_Analysis.sql
+│   ├── 05_Monthly_Review_Trends.sql
+│   ├── 06_Month_on_Month_Growth.sql
+│   ├── 07_Product_Ranking.sql
+│   ├── 08_Running_Total.sql
+│   └── 09_Discount_Performance.sql
+│
+├── python/
+│   └── cos.ipynb
+│
+├── powerbi/
+│   └── CosmoInsights.pbix
+│
+├── dashboard_screenshots/
+│   ├── home_page.png
+│   ├── overview_page.png
+│   ├── products_page.png
+│   └── sentiments_page.png
+│
+├── dataset/
+│   └── cosmoinsights.csv
+│
+└── README.md
+```
 
-## 🚀 How to View / Run
-1. Download `cosmo.pbit` and `cosmoinsights.csv`.
-2. Open `cosmo.pbit` in **Power BI Desktop** and connect the path to `cosmoinsights.csv` when prompted.
+## Project Outcome
+
+This project demonstrates an end-to-end data analytics workflow, from data cleaning and exploratory analysis to SQL-based business analysis and interactive dashboard development.
+
+It focuses on turning raw customer review data into meaningful business insights that can support better product and customer understanding.
